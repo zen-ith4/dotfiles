@@ -5,7 +5,7 @@
         "enableClaude": false,
         "enableGemini": true,
         "enableOpenrouter": false,
-        "ollamaHistoryJson": "[{\"id\":\"chat_1794691623527\",\"title\":\"Simple Greeting\",\"messages\":[{\"msgId\":\"m_mwgx22o7_1\",\"isUser\":true,\"text\":\"hi\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx22ov_2\",\"isUser\":false,\"text\":\"Gemini request failed (status 400). Requests ending with a model turn are not supported.\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2em2_3\",\"isUser\":true,\"text\":\"hi\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2emq_4\",\"isUser\":false,\"text\":\"Gemini request failed (status 400). Requests ending with a model turn are not supported.\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2tym_5\",\"isUser\":true,\"text\":\"hi\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2tzc_6\",\"isUser\":false,\"text\":\"Gemini request failed (status 400). Requests ending with a model turn are not supported.\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"}],\"claudeCodeCwd\":\"/home/arman\",\"claudeCodePermissionMode\":\"default\",\"provider\":\"gemini\",\"updatedAt\":1794691663612}]",
+        "ollamaHistoryJson": "[]",
         "showNews": true
     },
     "appearance": {
