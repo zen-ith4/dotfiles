@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Keep Awake
+Exec=sh -c "sleep 8 && caelestia shell idleInhibitor enable"

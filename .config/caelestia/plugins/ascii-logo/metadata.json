@@ -1,0 +1,13 @@
+{
+  "id": "ascii-logo",
+  "name": "ASCII Logo Widget",
+  "type": "quickshell",
+  "backgroundWidgets": [
+    {
+      "id": "asciiLogo",
+      "name": "ASCII Logo",
+      "component": "AsciiLogo.qml",
+      "z": 5
+    }
+  ]
+}

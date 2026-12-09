@@ -1,0 +1,629 @@
+{
+    "ai": {
+        "defaultGeminiModel": "gemini-4-hydrogen",
+        "defaultProvider": "gemini",
+        "enableClaude": false,
+        "enableGemini": true,
+        "enableOpenrouter": false,
+        "ollamaHistoryJson": "[{\"id\":\"chat_1794691623527\",\"title\":\"Simple Greeting\",\"messages\":[{\"msgId\":\"m_mwgx22o7_1\",\"isUser\":true,\"text\":\"hi\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx22ov_2\",\"isUser\":false,\"text\":\"Gemini request failed (status 400). Requests ending with a model turn are not supported.\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2em2_3\",\"isUser\":true,\"text\":\"hi\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2emq_4\",\"isUser\":false,\"text\":\"Gemini request failed (status 400). Requests ending with a model turn are not supported.\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2tym_5\",\"isUser\":true,\"text\":\"hi\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"},{\"msgId\":\"m_mwgx2tzc_6\",\"isUser\":false,\"text\":\"Gemini request failed (status 400). Requests ending with a model turn are not supported.\",\"isFinished\":true,\"thoughtText\":\"\",\"toolsJson\":\"\",\"usageText\":\"\",\"attachments\":\"\"}],\"claudeCodeCwd\":\"/home/arman\",\"claudeCodePermissionMode\":\"default\",\"provider\":\"gemini\",\"updatedAt\":1794691663612}]",
+        "showNews": true
+    },
+    "appearance": {
+        "font": {
+            "body": {
+                "family": "GoogleSansFlex"
+            },
+            "headline": {
+                "family": "GoogleSansFlex"
+            },
+            "label": {
+                "family": "GoogleSansFlex"
+            },
+            "mono": {
+                "family": ""
+            },
+            "title": {
+                "family": "GoogleSansFlex"
+            }
+        },
+        "pitchBlack": true,
+        "transparency": {
+            "layers": 0.35
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "invertColors": false
+        },
+        "desktopIconsEnabled": false,
+        "desktopLyrics": {
+            "alignment": 0,
+            "autoHide": true,
+            "invertColors": false
+        },
+        "materialYouIconsEnabled": true,
+        "materialYouIconsVibrant": true,
+        "musicSnowfall": {
+            "enabled": true
+        },
+        "videoWallpaperPaused": true,
+        "visualiser": {
+            "centerGap": 0.536712646484375,
+            "enabled": false
+        },
+        "wallpaperEnabled": true,
+        "wallpaperEngine": "auto",
+        "wallpaperFillMode": 2,
+        "wallpaperRecolor": false,
+        "wallpaperRecolorStrength": 0
+    },
+    "bar": {
+        "clock": {
+            "background": false,
+            "showDate": false,
+            "showIcon": false
+        },
+        "dock": {
+            "currentDesktopOnly": false,
+            "iconSize": 32,
+            "pinnedApps": [
+                "zen",
+                "spotify",
+                "discord"
+            ],
+            "previewOnDesktop": true,
+            "recolourIcons": false,
+            "showBadges": true,
+            "windowGrouping": "Combined"
+        },
+        "dodgeFocusedOnly": false,
+        "dodgeWindows": false,
+        "entries": [
+            {
+                "enabled": true,
+                "id": "logo",
+                "inStatusPill": false,
+                "zone": "left"
+            },
+            {
+                "enabled": true,
+                "id": "dock",
+                "inStatusPill": false,
+                "zone": "middle"
+            },
+            {
+                "enabled": true,
+                "id": "tray",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "statusIcons",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "statusIcon:ethernet",
+                "inStatusPill": true,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "updateIndicator",
+                "inStatusPill": true,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "statusIcon:audio",
+                "inStatusPill": true,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "perfNetwork",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "clock",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": true,
+                "id": "power",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "greeter",
+                "inStatusPill": false,
+                "zone": "left"
+            },
+            {
+                "enabled": false,
+                "id": "perfGpu",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "shortcuts",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "screencapture",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "keepawake",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "weather",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "perfCpu",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "media",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "appmenu",
+                "inStatusPill": false,
+                "zone": "left"
+            },
+            {
+                "enabled": false,
+                "id": "performance",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "perfStorage",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "notes",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "perfMemory",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "perfBattery",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "github",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:microphone",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:kbLayout",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:network",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:bluetooth",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:battery",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:nightlight",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:clipboard",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:notifications",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:lockStatus",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "statusIcon:privacy",
+                "inStatusPill": false,
+                "zone": "right"
+            },
+            {
+                "enabled": false,
+                "id": "workspaces",
+                "inStatusPill": false,
+                "zone": "left"
+            },
+            {
+                "enabled": false,
+                "id": "pinnedTray",
+                "inStatusPill": false,
+                "zone": "right"
+            }
+        ],
+        "fontScaleOffset": -0.05,
+        "github": {
+            "background": true
+        },
+        "greeter": {
+            "morningText": "Good Morning"
+        },
+        "islands": false,
+        "livePreviews": true,
+        "media": {
+            "autoHide": false,
+            "background": false,
+            "inverted": false,
+            "showTitle": false,
+            "showVisualiser": false
+        },
+        "performance": {
+            "pill": "cpu"
+        },
+        "persistent": true,
+        "popouts": {
+            "clock": true,
+            "statusIcons": true,
+            "tray": false
+        },
+        "position": "bottom",
+        "previewScale": 0.7,
+        "previewScaleWithBar": false,
+        "scale": 0.67,
+        "showOnHover": true,
+        "status": {
+            "showWifi": true
+        },
+        "statusIcons": [
+            {
+                "enabled": false,
+                "id": "lockStatus"
+            },
+            {
+                "enabled": false,
+                "id": "privacy"
+            },
+            {
+                "enabled": false,
+                "id": "microphone"
+            },
+            {
+                "enabled": false,
+                "id": "kbLayout"
+            },
+            {
+                "enabled": false,
+                "id": "network"
+            },
+            {
+                "enabled": true,
+                "id": "ethernet"
+            },
+            {
+                "enabled": false,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": true,
+                "id": "audio"
+            },
+            {
+                "enabled": false,
+                "id": "battery"
+            },
+            {
+                "enabled": false,
+                "id": "nightlight"
+            },
+            {
+                "enabled": false,
+                "id": "notifications"
+            },
+            {
+                "enabled": false,
+                "id": "clipboard"
+            }
+        ],
+        "tray": {
+            "background": true,
+            "compact": true,
+            "recolour": true,
+            "style": "inline"
+        },
+        "workspaces": {
+            "activeIndicator": true,
+            "activeTrail": false,
+            "displayType": "Shapes",
+            "maxWindowIcons": 0,
+            "occupiedBg": false,
+            "perMonitor": true,
+            "showUnoccupied": true,
+            "showWindows": true,
+            "showWindowsOnSpecialWorkspaces": true,
+            "shown": 1
+        }
+    },
+    "dashboard": {
+        "ambientColor": false,
+        "ambientOpacity": 0.15,
+        "colorizeMediaGif": false,
+        "dragThreshold": 60,
+        "hoverWidth": 50,
+        "profilePicShape": 0,
+        "showClockSeconds": false,
+        "showMedia": false,
+        "showNotes": false,
+        "showPerformance": true,
+        "showTerminal": false,
+        "showWeather": false
+    },
+    "dockPanel": {
+        "previewOnDesktop": true
+    },
+    "general": {
+        "caelestiaMode": true,
+        "checkUpdates": true,
+        "logo": "/home/arman/Downloads/arch-linux-white.png"
+    },
+    "launcher": {
+        "browseLayout": "Compact",
+        "confirmClearClipboard": true,
+        "enabled": true,
+        "favouriteApps": [
+            "org.kde.dolphin",
+            "com.teamspeak.teamspeak",
+            "zen",
+            "twintaillauncher",
+            "discord",
+            "com.ayugram.desktop",
+            "flclash",
+            "spotify",
+            "simple-music",
+            "firefox",
+            "ai.opencode.desktop",
+            "org.vinegarhq.Sober",
+            "steam",
+            "com.obsproject.Studio",
+            "teamspeak"
+        ],
+        "nameOverflow": "Tooltip",
+        "showBrowseOnEmpty": true,
+        "showOnHover": false,
+        "showPowerMenu": false
+    },
+    "osd": {
+        "enableMicrophone": true,
+        "enableVolume": true,
+        "position": "top",
+        "style": "radial"
+    },
+    "overview": {
+        "enabled": true,
+        "showOnHover": false
+    },
+    "services": {
+        "autoSchemeEnabled": true,
+        "smartScheme": true,
+        "weatherLocation": "32.0000,53.0000",
+        "weatherUnits": "Celsius"
+    },
+    "session": {
+        "entries": [
+            {
+                "command": [
+                ],
+                "icon": "",
+                "id": "logout",
+                "label": "Log out",
+                "media": "",
+                "type": "button"
+            },
+            {
+                "command": [
+                ],
+                "icon": "",
+                "id": "shutdown",
+                "label": "Shut down",
+                "media": "",
+                "type": "button"
+            },
+            {
+                "command": [
+                ],
+                "icon": "",
+                "id": "gif",
+                "label": "Session media",
+                "media": "",
+                "type": "media"
+            },
+            {
+                "command": [
+                ],
+                "icon": "",
+                "id": "sleep",
+                "label": "Sleep",
+                "media": "",
+                "type": "button"
+            },
+            {
+                "command": [
+                ],
+                "icon": "",
+                "id": "reboot",
+                "label": "Restart",
+                "media": "",
+                "type": "button"
+            }
+        ]
+    },
+    "sidebar": {
+        "enabled": true,
+        "pinned": false
+    },
+    "utilities": {
+        "quickToggles": [
+            {
+                "enabled": true,
+                "id": "keepAwake"
+            },
+            {
+                "enabled": true,
+                "id": "mic"
+            },
+            {
+                "enabled": true,
+                "id": "gameMode"
+            },
+            {
+                "enabled": true,
+                "id": "colorpicker"
+            },
+            {
+                "enabled": true,
+                "id": "dnd"
+            },
+            {
+                "enabled": true,
+                "id": "vpn"
+            },
+            {
+                "enabled": false,
+                "id": "settings"
+            },
+            {
+                "enabled": false,
+                "id": "wifi"
+            },
+            {
+                "enabled": false,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": false,
+                "id": "wallpaper"
+            },
+            {
+                "enabled": false,
+                "id": "restartShell"
+            },
+            {
+                "enabled": false,
+                "id": "pauseWallpaper"
+            },
+            {
+                "enabled": false,
+                "id": "visualiser"
+            },
+            {
+                "enabled": false,
+                "id": "nightlight"
+            },
+            {
+                "enabled": false,
+                "id": "quickShare"
+            },
+            {
+                "enabled": false,
+                "id": "launcher"
+            },
+            {
+                "enabled": false,
+                "id": "overview"
+            },
+            {
+                "enabled": false,
+                "id": "dashboard"
+            },
+            {
+                "enabled": false,
+                "id": "hotspot"
+            },
+            {
+                "enabled": false,
+                "id": "easyeffects"
+            }
+        ],
+        "quickTogglesCustomOrder": true,
+        "quickTogglesPerPage": 7
+    },
+    "webCursor": {
+        "build": {
+            "auto": true,
+            "autoInstall": true
+        },
+        "cursor": {
+            "blacklist": [
+            ],
+            "enabled": true,
+            "height": 128,
+            "selectTheme": "variant4-ciallo",
+            "themesDir": "/home/arman/.config/caelestia/webcursor",
+            "width": 128
+        },
+        "shortcut": "Meta+Ctrl+C",
+        "upload": {
+            "installGlobal": false
+        }
+    }
+}

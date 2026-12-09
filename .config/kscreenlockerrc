@@ -1,0 +1,5 @@
+[Greeter]
+WallpaperPlugin=org.kde.image
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file:///home/arman/Pictures/Wallpapers/e90d8bce20d051ad186aaf0c900839a9_upscaled.jpg

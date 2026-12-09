@@ -1,0 +1,14 @@
+[Desktop Entry]
+# X-Generated-By=fluxer-desktop
+Type=Application
+Name=Fluxer Canary
+Comment=Fluxer
+Exec="/opt/fluxer-canary/fluxer-canary" --autostart
+TryExec=/opt/fluxer-canary/fluxer-canary
+Terminal=false
+Categories=Network;InstantMessaging;
+StartupWMClass=app.fluxer.FluxerDesktopCanary
+SingleMainWindow=true
+X-GNOME-Autostart-enabled=false
+Hidden=true
+StartupNotify=false

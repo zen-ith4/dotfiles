@@ -1,0 +1,42 @@
+[General]
+Order=caelestia-xwaylandvideobridge,caelestia-pip,caelestia-dialogs,caelestia-opacity
+
+[caelestia-dialogs]
+Description=Caelestia: center dialogs
+placement=5
+placementrule=2
+types=32
+
+[caelestia-opacity]
+Description=Caelestia: window opacity
+opacityinactive=95
+opacityinactiverule=2
+types=33
+
+[caelestia-pip]
+Description=Caelestia: pin picture-in-picture
+above=true
+aboverule=2
+title=Picture(-| )in(-| )[Pp]icture
+titlematch=3
+
+[caelestia-xwaylandvideobridge]
+Description=Caelestia: hide xwaylandvideobridge
+below=true
+belowrule=2
+decorationpolicy=none
+decorationpolicyrule=2
+opacityactive=0
+opacityactiverule=2
+opacityinactive=0
+opacityinactiverule=2
+placement=0
+placementrule=2
+skippager=true
+skippagerrule=2
+skipswitcher=true
+skipswitcherrule=2
+skiptaskbar=true
+skiptaskbarrule=2
+wmclass=xwaylandvideobridge
+wmclassmatch=2

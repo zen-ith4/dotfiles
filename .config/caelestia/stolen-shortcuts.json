@@ -1,0 +1,11 @@
+[
+    {
+        "action": "Cube",
+        "actionFriendlyName": "Toggle Cube",
+        "component": "kwin",
+        "componentFriendlyName": "KWin",
+        "keys": [
+            "Meta+C"
+        ]
+    }
+]

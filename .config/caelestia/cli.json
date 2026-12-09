@@ -1,0 +1,8 @@
+{
+    "wallpaper": {
+        "postHook": "sudo /usr/local/bin/caelestia-greeter-sync --posthook"
+    },
+    "theme": {
+        "postHook": "sudo /usr/local/bin/caelestia-greeter-sync --posthook"
+    }
+}
