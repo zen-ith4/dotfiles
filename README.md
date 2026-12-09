@@ -1,5 +1,7 @@
 # dotfiles
 
+![Desktop preview](assets/preview.png)
+
 Hand-written Linux desktop configs (CachyOS / KDE Plasma + Caelestia shell).
 
 Layout mirrors `$HOME`, so files restore to the same relative paths.

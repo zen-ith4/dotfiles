@@ -87,6 +87,9 @@ user-places.xbel*
 *.png
 *.jpg
 *.jpeg
+# keep the README preview
+!assets/
+!assets/preview.png
 *.gif
 *.ico
 *.woff
